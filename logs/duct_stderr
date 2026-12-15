@@ -1,0 +1,9 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+run_steps.py count-streamed: UnstreamableAssetsError: 1 assets have no blob on S3, so they cannot be streamed: ['sub-I32/sub-I32_sample-brain_chunk-001_OCT.ome.zarr']
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
